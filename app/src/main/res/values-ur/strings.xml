@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قرآن و حدیث</string>
+    <string name="app_tagline">تلاوت • سماعت • علم</string>
+    <string name="nav_home">ہوم</string>
+    <string name="nav_quran">قرآن</string>
+    <string name="nav_reciters">قراء</string>
+    <string name="nav_books">کتب</string>
+    <string name="nav_settings">ترتیبات</string>
+</resources>

@@ -1,0 +1,153 @@
+package com.example.data.catalog
+
+data class SukoonState(
+    val id: String,
+    val title: String,
+    val urduTitle: String,
+    val ayahReference: String,
+    val surahNumber: Int,
+    val ayahNumber: Int,
+    val arabicAyah: String,
+    val englishAyah: String,
+    val urduAyah: String,
+    val duaArabic: String,
+    val duaTransliteration: String,
+    val duaEnglish: String,
+    val duaUrdu: String,
+    val duaReference: String
+)
+
+object SukoonCatalog {
+    val disclaimer = "Sukoon offers Quranic remembrance and prophetic supplications for spiritual reflection. It is not a medical or mental-health diagnosis or treatment."
+
+    val states: List<SukoonState> = listOf(
+        SukoonState(
+            id = "grateful",
+            title = "Grateful",
+            urduTitle = "شکر گزار",
+            ayahReference = "Surah Ibrahim • 14:7",
+            surahNumber = 14,
+            ayahNumber = 7,
+            arabicAyah = "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌ",
+            englishAyah = "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.'",
+            urduAyah = "اور جب تمہارے پروردگار نے اعلان فرما دیا کہ اگر تم شکر کرو گے تو میں تمہیں اور زیادہ دوں گا، اور اگر ناشکری کرو گے تو بے شک میرا عذاب سخت ہے۔",
+            duaArabic = "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+            duaTransliteration = "Allahumma a'inni 'ala dhikrika wa shukrika wa husni 'ibadatik",
+            duaEnglish = "O Allah, help me to remember You, to give thanks to You, and to worship You in the best manner.",
+            duaUrdu = "اے اللہ! اپنے ذکر، اپنے شکر اور اپنی بہترین عبادت پر میری مدد فرما۔",
+            duaReference = "Sunan Abi Dawud 1522"
+        ),
+        SukoonState(
+            id = "anxious",
+            title = "Anxious",
+            urduTitle = "پریشان",
+            ayahReference = "Surah Ar-Ra'd • 13:28",
+            surahNumber = 13,
+            ayahNumber = 28,
+            arabicAyah = "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+            englishAyah = "Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.",
+            urduAyah = "جو لوگ ایمان لائے اور جن کے دل اللہ کے ذکر سے مطمئن ہوتے ہیں، جان لو کہ اللہ ہی کے ذکر سے دلوں کو اطمینان ملتا ہے۔",
+            duaArabic = "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+            duaTransliteration = "Allahumma inni a'udhu bika minal-hammi wal-hazan, wal-'ajzi wal-kasal, wal-bukhli wal-jubn, wa dala'id-dayni wa ghalabatir-rijal",
+            duaEnglish = "O Allah, I seek refuge in You from anxiety and sorrow, weakness and laziness, miserliness and cowardice, the burden of debts and being overpowered by people.",
+            duaUrdu = "اے اللہ! میں تیری پناہ مانگتا ہوں فکر اور غم سے، عاجزی اور سستی سے، بخل اور بزدلی سے، قرض کے بوجھ اور لوگوں کے غلبے سے۔",
+            duaReference = "Sahih al-Bukhari 6369"
+        ),
+        SukoonState(
+            id = "sad",
+            title = "Sad",
+            urduTitle = "غمگین",
+            ayahReference = "Surah Ash-Sharh • 94:5–6",
+            surahNumber = 94,
+            ayahNumber = 5,
+            arabicAyah = "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+            englishAyah = "For indeed, with hardship [will be] ease. Indeed, with hardship [will be] ease.",
+            urduAyah = "پس بے شک مشکل کے ساتھ آسانی ہے۔ یقیناً مشکل کے ساتھ آسانی ہے۔",
+            duaArabic = "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+            duaTransliteration = "Inna lillahi wa inna ilayhi raji'un. Allahumma'jurni fi musibati wa akhlif li khayran minha",
+            duaEnglish = "Indeed, to Allah we belong and to Him we shall return. O Allah, reward me in my affliction and replace it for me with something better.",
+            duaUrdu = "بے شک ہم اللہ ہی کے ہیں اور ہمیں اسی کی طرف لوٹنا ہے۔ اے اللہ! مجھے میری مصیبت میں اجر عطا فرما اور اس کے بدلے مجھے اس سے بہتر عطا فرما۔",
+            duaReference = "Sahih Muslim 918"
+        ),
+        SukoonState(
+            id = "seeking_guidance",
+            title = "Seeking Guidance",
+            urduTitle = "ہدایت کا طالب",
+            ayahReference = "Surah Al-Fatihah • 1:6",
+            surahNumber = 1,
+            ayahNumber = 6,
+            arabicAyah = "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+            englishAyah = "Guide us to the straight path.",
+            urduAyah = "ہمیں سیدھے راستے کی ہدایت عطا فرما۔",
+            duaArabic = "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
+            duaTransliteration = "Allahumma-hdini wa saddidni",
+            duaEnglish = "O Allah, guide me and keep me steadfast on the right path.",
+            duaUrdu = "اے اللہ! مجھے ہدایت عطا فرما اور مجھے درست راہ پر قائم رکھ۔",
+            duaReference = "Sahih Muslim 2725"
+        ),
+        SukoonState(
+            id = "feeling_lost",
+            title = "Feeling Lost",
+            urduTitle = "بھٹکا ہوا",
+            ayahReference = "Surah Al-Baqarah • 2:186",
+            surahNumber = 2,
+            ayahNumber = 186,
+            arabicAyah = "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ",
+            englishAyah = "And when My servants ask you, [O Muhammad], concerning Me — indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.",
+            urduAyah = "اور جب میرے بندے آپ سے میرے متعلق پوچھیں تو میں قریب ہوں، دعا کرنے والے کی دعا قبول کرتا ہوں جب وہ مجھے پکارتا ہے۔",
+            duaArabic = "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+            duaTransliteration = "Ya Hayyu ya Qayyum bi-rahmatika astaghith, aslih li sha'ni kullahu wa la takilni ila nafsi tarfata 'ayn",
+            duaEnglish = "O Ever-Living, O Sustainer of all, in Your mercy I seek relief. Rectify all of my affairs and do not leave me to myself even for the blink of an eye.",
+            duaUrdu = "اے زندہ اور قائم رکھنے والے! میں تیری رحمت کے وسیلے سے فریاد کرتا ہوں، میرے تمام معاملات سنوار دے اور پلک جھپکنے کے برابر بھی مجھے میرے نفس کے حوالے نہ کر۔",
+            duaReference = "Sunan al-Kubra al-Nasa'i 10330"
+        ),
+        SukoonState(
+            id = "angry",
+            title = "Angry",
+            urduTitle = "غصہ",
+            ayahReference = "Surah Ali 'Imran • 3:134",
+            surahNumber = 3,
+            ayahNumber = 134,
+            arabicAyah = "وَٱلْكَـٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+            englishAyah = "And who restrain anger and who pardon the people — and Allah loves the doers of good.",
+            urduAyah = "اور جو غصے کو پی جانے والے اور لوگوں کو معاف کرنے والے ہیں، اور اللہ احسان کرنے والوں سے محبت کرتا ہے۔",
+            duaArabic = "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+            duaTransliteration = "A'udhu billahi minash-shaytanir-rajim",
+            duaEnglish = "I seek refuge in Allah from the accursed Satan.",
+            duaUrdu = "میں شیطان مردود سے اللہ کی پناہ مانگتا ہوں۔",
+            duaReference = "Sahih al-Bukhari 6115"
+        ),
+        SukoonState(
+            id = "hopeful",
+            title = "Hopeful",
+            urduTitle = "پرامید",
+            ayahReference = "Surah Az-Zumar • 39:53",
+            surahNumber = 39,
+            ayahNumber = 53,
+            arabicAyah = "قُلْ يَـٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا",
+            englishAyah = "Say, 'O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins.'",
+            urduAyah = "کہہ دیجیے کہ اے میرے بندو جنہوں نے اپنی جانوں پر زیادتی کی ہے، اللہ کی رحمت سے ناامید نہ ہو، بے شک اللہ تمام گناہ بخش دیتا ہے۔",
+            duaArabic = "اللَّهُمَّ إِنِّي أَسْأَلُكَ رَحْمَتَكَ الَّتِي وَسِعَتْ كُلَّ شَيْءٍ",
+            duaTransliteration = "Allahumma inni as'aluka rahmatakallati wasi'at kulla shay'",
+            duaEnglish = "O Allah, I ask You for Your mercy which encompasses all things.",
+            duaUrdu = "اے اللہ! میں تجھ سے تیری اس رحمت کا سوال کرتا ہوں جو ہر چیز پر محیط ہے۔",
+            duaReference = "Quran 7:156 / Masnoon Supplication"
+        ),
+        SukoonState(
+            id = "peaceful",
+            title = "Peaceful",
+            urduTitle = "پرسکون",
+            ayahReference = "Surah Al-Fajr • 89:27–30",
+            surahNumber = 89,
+            ayahNumber = 27,
+            arabicAyah = "يَـٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ ۝ ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً",
+            englishAyah = "[To the righteous it will be said], 'O reassured soul, return to your Lord, well-pleased and pleasing [to Him].'",
+            urduAyah = "اے اطمینان والی روح! اپنے پروردگار کی طرف لوٹ جا، اس حال میں کہ تو اس سے راضی اور وہ تجھ سے راضی ہے۔",
+            duaArabic = "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+            duaTransliteration = "Allahumma Antas-Salam wa minkas-salam, tabarakta ya Dhal-Jalali wal-Ikram",
+            duaEnglish = "O Allah, You are Peace and from You comes peace. Blessed are You, O Possessor of Majesty and Honor.",
+            duaUrdu = "اے اللہ! تو ہی سلامتی والا ہے اور تیری ہی طرف سے سلامتی ہے، تو بابرکت ہے اے عظمت و بزرگی والے۔",
+            duaReference = "Sahih Muslim 591"
+        )
+    )
+}

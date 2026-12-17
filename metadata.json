@@ -1,0 +1,6 @@
+{
+  "name": "Quran & Hadith",
+  "description": "Read, Listen, Learn — Complete Islamic companion for Quran, authentic Hadith, reciters, prayer times, Qibla compass, duas, 99 Names, and digital Tasbeeh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

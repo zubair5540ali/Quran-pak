@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ivory_cream">#FFFFFDF5</color>
+    <color name="royal_forest_green">#FF07543D</color>
+    <color name="deep_emerald">#FF064E3B</color>
+    <color name="antique_gold">#FFC6A15B</color>
+    <color name="soft_beige">#FFF3EBDD</color>
+    <color name="main_text">#FF17251F</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
